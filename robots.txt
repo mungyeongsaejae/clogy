@@ -1,0 +1,27 @@
+# 클로기 문경새재점 — 모든 크롤러 허용
+User-agent: *
+Allow: /
+
+# AI 크롤러 명시적 허용 (AI 검색 노출 목적)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Yeti
+Allow: /
+User-agent: Daumoa
+Allow: /
+
+Sitemap: https://REPLACE-WITH-YOUR-DOMAIN.com/sitemap.xml
