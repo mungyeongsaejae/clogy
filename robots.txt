@@ -24,4 +24,4 @@ Allow: /
 User-agent: Daumoa
 Allow: /
 
-Sitemap: https://REPLACE-WITH-YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://mungyeongsaejae.github.io/clogy/sitemap.xml
