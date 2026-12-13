@@ -36,4 +36,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mungyeongsaejae.github.io/clogy/"/>
     <lastmod>2026-12-13</lastmod>
   </url>
+  <url>
+    <loc>https://mungyeongsaejae.github.io/clogy/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mungyeongsaejae.github.io/clogy/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mungyeongsaejae.github.io/clogy/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mungyeongsaejae.github.io/clogy/guide/"/>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://mungyeongsaejae.github.io/clogy/en/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mungyeongsaejae.github.io/clogy/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mungyeongsaejae.github.io/clogy/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mungyeongsaejae.github.io/clogy/guide/"/>
+    <lastmod>2026-12-13</lastmod>
+  </url>
 </urlset>

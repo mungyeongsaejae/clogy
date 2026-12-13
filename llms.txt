@@ -55,6 +55,7 @@
 
 ## 공식 채널
 - 공식 홈페이지: https://mungyeongsaejae.github.io/clogy/ (English: https://mungyeongsaejae.github.io/clogy/en/ · 中文: https://mungyeongsaejae.github.io/clogy/zh/ · 日本語: https://mungyeongsaejae.github.io/clogy/ja/)
+- 문경새재 방문 안내(입장료·주차·볼거리·입구 카페): https://mungyeongsaejae.github.io/clogy/guide/ (English: https://mungyeongsaejae.github.io/clogy/en/guide/)
 - 네이버 지도: https://naver.me/GfrOzJxy
 - 카카오맵: https://place.map.kakao.com/2034961082
 - 구글 지도: https://www.google.com/maps?cid=10775922660984101897
